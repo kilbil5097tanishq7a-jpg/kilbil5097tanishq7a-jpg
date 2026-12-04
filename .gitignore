@@ -1,0 +1,7 @@
+﻿uploads/
+working/
+*recovery-codes*
+*.pem
+.env*
+*.key
+secrets/
